@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="/assets/icon/Youtube_logo.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="resete.css" />
+    <title>Clone do YouTube</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header-container">
+      <div class="header-content">
+        <div class="menu-mobile">
+          <button class="menu-button">☰</button>
+        </div>
+        <div class="logo">
+          <img src="assets/images/youtube 1.svg" alt="Youtube_logo" />
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Pesquisar..." class="search-input" />
+        <button class="search-button">
+          <img src="/assets/icon/search.svg" alt="Buscar" />
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <ul class="actions-list">
+          <li><img src="/assets/icon/video.svg" alt="Criar Vídeo" /></li>
+          <li><img src="/assets/icon/bell.svg" alt="Notificações" /></li>
+          <li>
+            <img
+              src="/assets/images/Avatar.svg"
+              alt="Meu Perfil"
+              class="avatar"
+            />
+          </li>
+        </ul>
+      </div>
+    </header>
+    <main class="video-grid">
+      <article class="watching-video-container">
+        <div class="watching-video-content">
+          <iframe
+            width="952"
+            height="537"
+            src="https://www.youtube.com/embed/6j9m6QCMjy0?si=8vQ_VG8larKFBsPK"
+            title="YouTube video player"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="video-details-container">
+          <h1 class="video-title">
+            Semana Front-end | Dia 01: Construindo uma Landing Page no Mundo
+            Invertido com HTML e CSS
+          </h1>
+
+          <div class="video-actions">
+            <div class="video-toolbar">
+              <div class="channel-container">
+                <img
+                  src="assets/images/Channel Avatar.svg"
+                  alt="Avatar DIO"
+                  class="channel-avatar"
+                />
+                <div>
+                  <p class="channel-name">DIO</p>
+                  <span class="subscriber-count">83,3 mil inscritos</span>
+                </div>
+              </div>
+              <button class="btn-subscribe">inscreva-se</button>
+            </div>
+
+            <ul class="action-buttons">
+              <li class="action-buttons-list">
+                <img
+                  src="assets/icon/thumbs-up.svg"
+                  alt="thumbs-up icon"
+                  class="action-icon"
+                />
+                <p>20 mil</p>
+              </li>
+              <li class="action-buttons-list">
+                <img
+                  src="assets/icon/thumbs-down.svg"
+                  alt="thumbs-down icon"
+                  class="action-icon"
+                />
+                <p>Não gostei</p>
+              </li>
+              <li class="action-buttons-list">
+                <img
+                  src="assets/icon/share-2.svg"
+                  alt="Share icon"
+                  class="action-icon"
+                />
+                <p>Compartilhar</p>
+              </li>
+              <li class="action-buttons-list">
+                <img
+                  src="assets/icon/download.svg"
+                  alt="Download icon"
+                  class="action-icon"
+                />
+                <p>Download</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="video-description-wrapper">
+            <div class="video-description">
+              <h2 class="description-stats">
+                28.418 visualizações • Transmitido ao vivo em 23 ago. de 2022
+              </h2>
+              <p class="description-text">
+                Inicie uma aventura imersiva no mundo do Front-end com HTML e
+                CSS. Para isso, criaremos uma landing page com a temática da
+                série Stranger Things, a qual contará com a implementação de um
+                theme switcher (light e dark) para explorarmos os mistérios do
+                mundo invertido.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-details">
+          <img
+            src="assets/images/Thumb.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">
+              Geração Tech Unimed - BH - Ciência de Dados
+            </h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">
+              2,1 mil visualizações Transmitido há 2 dias
+            </p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 12.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">Scrum Talks</h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">
+              1,6 mil visualizações Transmitido há 3 dias
+            </p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 13.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">Machine Learning Avançado - Fast Track</h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">
+              1,7 mil visualizações Transmitido há 4 dias
+            </p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 14.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">Global Skills #2 - Project Planning</h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">971 visualizações Transmitido há 5 dias</p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 15.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">
+              Como aprender a programar Python do ZERO
+            </h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">711 visualizações Transmitido há 6 dias</p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/Thumb.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">
+              Geração Tech Unimed - BH - Ciência de Dados
+            </h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">
+              2,1 mil visualizações Transmitido há 2 dias
+            </p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 12.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">Scrum Talks</h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">
+              1,6 mil visualizações Transmitido há 3 dias
+            </p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 13.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">Machine Learning Avançado - Fast Track</h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">
+              1,7 mil visualizações Transmitido há 4 dias
+            </p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 14.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">Global Skills #2 - Project Planning</h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">971 visualizações Transmitido há 5 dias</p>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <img
+            src="assets/images/image 15.svg"
+            alt="Canal"
+            class="channel-avatar-card"
+          />
+          <div class="video-info">
+            <h3 class="video-title">
+              Como aprender a programar Python do ZERO
+            </h3>
+            <p class="channel-name">DigitalInnovationOne</p>
+            <p class="video-stats">711 visualizações Transmitido há 6 dias</p>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer></footer>
+  </body>
+</html>

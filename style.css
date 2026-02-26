@@ -1,0 +1,346 @@
+.header-container {
+  width: 100%;
+  height: 3.375rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.625rem;
+  padding: 0.625rem 1rem;
+  background-color: #ffffff;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-content {
+  display: flex;
+  gap: 0 1.25rem;
+}
+
+.menu-button {
+  font-size: 1.25rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.logo {
+  max-width: 5.625rem;
+  width: 100%;
+  height: 1.25rem;
+  padding: 0;
+
+  img {
+    max-width: 5.625rem;
+    width: 100%;
+  }
+
+  @media (max-width: 500px) {
+    display: none;
+  }
+}
+
+.search-box {
+  display: flex;
+  max-width: 25.25rem;
+  width: 100%;
+  height: 25.25rem;
+}
+
+.search-box .search-input {
+  max-width: 22.5rem;
+  width: 100%;
+  height: 2.3125rem;
+  border: 1px solid #cccccc;
+  padding: 0.3125rem;
+}
+
+.search-box .search-button {
+  max-width: 2.5rem;
+  width: 100%;
+  height: 2.3125rem;
+  cursor: pointer;
+}
+
+.header-container .header-actions {
+  max-width: 8.125rem;
+  width: 100%;
+}
+
+.header-container .header-actions .actions-list {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  text-decoration: none;
+  list-style: none;
+
+  li {
+    img {
+      max-width: 1.5625rem;
+      width: 100%;
+      height: auto;
+      cursor: pointer;
+    }
+  }
+}
+
+.header-container .header-actions .actions-list .avatar {
+  max-width: 2.125rem;
+  width: 100%;
+}
+
+.video-grid {
+  display: flex;
+  flex-direction: row;
+  align-items: normal;
+  justify-content: space-between;
+  gap: 0.625rem;
+  max-width: 90rem;
+  width: 100%;
+  margin-top: 2.75rem;
+
+  @media (max-width: 1369px) {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0.2rem 0 0.2rem;
+  }
+}
+
+.video-grid .watching-video-container {
+  max-width: 56.25rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.video-grid .watching-video-container .watching-video-content {
+  width: 100%;
+  max-width: 59.5rem;
+}
+
+.video-grid .watching-video-container .watching-video-content iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.75rem;
+}
+
+.video-grid .watching-video-container .video-details-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-grid .video-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.video-grid .video-title {
+  max-width: 54.4375rem;
+  width: 100%;
+  height: auto;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.video-grid .video-actions {
+  max-width: 56.375rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1.25rem;
+}
+.video-grid .video-actions .video-toolbar {
+  max-width: 23.125rem;
+  width: 100%;
+  height: 2.625rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.3125rem;
+}
+
+.video-grid .video-actions .channel-container {
+  max-width: 10rem;
+  width: 100%;
+  height: 2.625rem;
+  padding: auto;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.1875rem;
+}
+
+.video-grid .video-actions .channel-container .channel-avatar {
+  width: 2.5rem;
+}
+
+.video-grid .video-actions .channel-container .channel-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.video-grid .video-actions .channel-container .subscriber-count {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #515151;
+}
+
+.video-grid .video-actions .btn-subscribe {
+  max-width: 9.9375rem;
+  width: 100%;
+  border: none;
+  background-color: #cc0000;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+.video-grid .video-actions .action-buttons {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0 0.2rem;
+}
+.video-grid .video-actions .action-buttons-list {
+  display: flex;
+  align-items: center;
+  gap: 0.3125rem;
+  list-style: none;
+  cursor: pointer;
+
+  @media (max-width: 505px) {
+    font-size: 0.9rem;
+  }
+  @media (max-width: 432px) {
+    font-size: 0.7rem;
+  }
+}
+.video-grid .video-actions .action-icon {
+  width: 1.5rem;
+
+  @media (max-width: 394px) {
+    width: 1.25rem;
+  }
+}
+.video-grid .watching-video-container .video-description .description-stats {
+  max-width: 25.0625rem;
+  width: 100%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+}
+.video-grid .watching-video-container .video-description .description-text {
+  max-width: 31.875rem;
+  width: 100%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #515151;
+  margin-top: 1.25rem;
+}
+
+.video-grid .video-card {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  width: 24.375rem;
+  height: auto;
+  padding: 1.25rem 0;
+
+  @media (max-width: 1369px) {
+    max-width: 56.25rem;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.video-grid .video-card .video-details {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 24.375rem;
+
+  @media (max-width: 835px) {
+    width: 23.75rem;
+    height: auto;
+  }
+
+  @media (max-width: 811px) {
+    width: 100%;
+    height: auto;
+  }
+
+  @media (max-width: 657px) {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+  }
+  @media (max-width: 493px) {
+    width: 100%;
+    height: auto;
+  }
+}
+.video-grid .video-card .video-details .channel-avatar-card {
+  width: 12.5rem;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  flex: 1;
+
+  @media (max-width: 811px) {
+    width: 26.25rem;
+    height: auto;
+  }
+  @media (max-width: 657px) {
+    max-width: 41.25rem;
+    width: 100%;
+  }
+}
+
+.video-grid .video-card .video-details .video-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6875rem;
+  width: 12.5rem;
+
+  height: auto;
+  flex: 1;
+  /* background-color: #3f0606; */
+
+  @media (max-width: 811px) {
+    height: 12.5rem;
+  }
+
+  @media (max-width: 657px) {
+    max-width: 38.75rem;
+    width: 100%;
+  }
+}
+
+.video-grid .video-card .video-details .video-title {
+  width: 12.5rem;
+  min-height: 2.4375rem;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 600;
+
+  @media (max-width: 811px) {
+    width: 100%;
+    font-size: 1.4375rem;
+  }
+}
+.video-grid .video-card .video-details .channel-name {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: #515151;
+}
+.video-grid .video-card .video-details .video-stats {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #515151;
+}
